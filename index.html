@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMÉRE — Luxury Reed Diffusers &amp; Home Fragrance</title>
+  <meta name="description" content="LUMÉRE is a contemporary luxury home-fragrance house specialising in reed diffusers, botanical oils, and refillable glass vessels.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- A. Navigation Bar -->
+  <header class="site-header site-header--solid">
+    <div class="container nav-inner">
+      <div style="display:flex; align-items:center;">
+        <button type="button" class="mobile-menu-btn" data-open-mobile aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+        <nav class="nav-left" aria-label="Primary">
+          <a href="shop.html" class="nav-link">Shop</a>
+          <a href="#collections" class="nav-link">Collections</a>
+          <a href="story.html" class="nav-link">Our Story</a>
+        </nav>
+      </div>
+
+      <a href="index.html" class="nav-logo">LUMÉRE</a>
+
+      <div class="nav-right">
+        <button type="button" class="nav-icon-btn" data-open-search aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.2" y2="16.2"></line></svg>
+          <span class="nav-icon-label">Search</span>
+        </button>
+        <button type="button" class="nav-icon-btn" data-open-account aria-label="Account">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"></path></svg>
+          <span class="nav-icon-label">Account</span>
+        </button>
+        <button type="button" class="nav-icon-btn" data-open-cart aria-label="Shopping Bag">
+          <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg>
+          <span class="nav-icon-label">Bag</span>
+          <span class="cart-count" data-cart-count style="display:none;">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- B. Hero Section -->
+    <section class="hero hero--split">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__eyebrow">Home Fragrance Atelier · Est. 2026</span>
+          <h1 class="hero__title">Make Space for Stillness.</h1>
+          <p class="hero__subtitle">Thoughtfully crafted fragrances for the spaces you call home.</p>
+          <a href="shop.html" class="btn btn--primary">Explore the Collection</a>
+        </div>
+        <div class="hero__media">
+          <img src="assets/images/hero.jpg" alt="LUMÉRE amber glass reed diffuser on travertine stone in morning sunlight">
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Featured Collections -->
+    <section id="collections" class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Curated Olfactory Worlds</span>
+            <h2 class="section-title" style="margin-top:0.5rem;">Featured Collections</h2>
+          </div>
+          <a href="shop.html" class="btn btn--subtle">View All Fragrances</a>
+        </div>
+
+        <div class="collections-grid">
+          <a href="shop.html?collection=signature" class="collection-card reveal">
+            <div class="collection-card__media">
+              <img src="assets/images/santal-cedar.jpg" alt="The Signature Collection reed diffuser" loading="lazy">
+            </div>
+            <span class="collection-card__index">01</span>
+            <h3 class="collection-card__title">The Signature Collection</h3>
+            <p class="collection-card__desc">Everyday luxury fragrances composed around warm woods, dry amber, and quiet resin.</p>
+            <span class="collection-card__link">Discover <span>→</span></span>
+          </a>
+
+          <a href="shop.html?collection=botanical" class="collection-card reveal">
+            <div class="collection-card__media">
+              <img src="assets/images/white-tea-fig.jpg" alt="The Botanical Collection reed diffuser" loading="lazy">
+            </div>
+            <span class="collection-card__index">02</span>
+            <h3 class="collection-card__title">The Botanical Collection</h3>
+            <p class="collection-card__desc">Inspired by nature and greenery—crushed fig leaf, white tea, and sunlit citrus blossom.</p>
+            <span class="collection-card__link">Discover <span>→</span></span>
+          </a>
+
+          <a href="refills.html" class="collection-card reveal">
+            <div class="collection-card__media">
+              <img src="assets/images/refill-system.jpg" alt="The Refill Collection amber glass bottles" loading="lazy">
+            </div>
+            <span class="collection-card__index">03</span>
+            <h3 class="collection-card__title">The Refill Collection</h3>
+            <p class="collection-card__desc">Sustainable fragrance, thoughtfully renewed in recyclable apothecary glass.</p>
+            <span class="collection-card__link">Discover <span>→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Bestselling Products -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">Most Loved</span>
+            <h2 class="section-title" style="margin-top:0.5rem;">Bestselling Reed Diffusers</h2>
+          </div>
+          <a href="shop.html?collection=diffusers" class="btn btn--subtle">Shop All Diffusers</a>
+        </div>
+
+        <div id="bestsellers-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- E. Brand Philosophy Section -->
+    <section class="section">
+      <div class="container">
+        <div class="philosophy-grid">
+          <div class="philosophy-media reveal">
+            <div class="philosophy-media__frame">
+              <img src="assets/images/philosophy-interior.jpg" alt="Minimalist living room with LUMÉRE reed diffuser on travertine table" loading="lazy">
+            </div>
+            <div class="philosophy-caption">Morning light &amp; Santal &amp; Cedar — Living Sanctuary</div>
+          </div>
+
+          <div class="philosophy-body reveal">
+            <span class="eyebrow">Our Philosophy</span>
+            <h2 class="section-title">Fragrance is the Feeling of a Space.</h2>
+            <p>
+              At LUMÉRE, we believe scent is the quietest form of architecture. Long before a room is remembered for its furniture or light, it is remembered for how it made you breathe.
+            </p>
+            <p>
+              Each reed diffuser is hand-poured in small batches using plant-derived carrier oils and fine botanical essences—designed to diffuse gently, without flame or haste, transforming everyday rooms into personal sanctuaries.
+            </p>
+
+            <div class="philosophy-pillars">
+              <div>
+                <h3 class="pillar-title">Slow Diffusion</h3>
+                <p class="pillar-desc">Alcohol-free botanical base for 16 to 20 weeks of even scent throw.</p>
+              </div>
+              <div>
+                <h3 class="pillar-title">Clean Formulation</h3>
+                <p class="pillar-desc">Free from phthalates, parabens, and synthetic dyes. Mindfully crafted.</p>
+              </div>
+            </div>
+
+            <a href="story.html" class="btn btn--outline">Read Our Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. The Refill Revolution -->
+    <section class="section section--olive">
+      <div class="container">
+        <div class="refill-split">
+          <div class="reveal">
+            <span class="eyebrow">The Refill Revolution</span>
+            <h2 class="section-title" style="margin:0.8rem 0 1.25rem;">Refill. Reuse. Repeat.</h2>
+            <p class="lead">
+              A beautiful glass vessel should never be single-use. Our refill system lets you keep your original LUMÉRE diffuser for years—replenishing only the oil and natural rattan reeds.
+            </p>
+
+            <div class="refill-list">
+              <div class="refill-list__item">
+                <span class="refill-list__num">01</span>
+                <span class="refill-list__text">72% less packaging waste per refill</span>
+              </div>
+              <div class="refill-list__item">
+                <span class="refill-list__num">02</span>
+                <span class="refill-list__text">Reusable heavy-base glass vessels</span>
+              </div>
+              <div class="refill-list__item">
+                <span class="refill-list__num">03</span>
+                <span class="refill-list__text">Easy-to-pour recyclable refill bottles</span>
+              </div>
+              <div class="refill-list__item">
+                <span class="refill-list__num">04</span>
+                <span class="refill-list__text">Long-lasting fragrance with fresh reeds</span>
+              </div>
+            </div>
+
+            <a href="refills.html" class="btn btn--light">Discover Refills</a>
+          </div>
+
+          <div class="refill-media reveal">
+            <img src="assets/images/refill-system.jpg" alt="LUMÉRE refill bottle beside original glass reed diffuser" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Fragrance Finder -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Interactive Consultation</span>
+          <h2 class="section-title">Find Your Atmosphere</h2>
+          <p class="lead">Select the mood you wish to invite into your space, and we will pair you with its signature scent.</p>
+        </div>
+
+        <div class="mood-tabs reveal" role="tablist" aria-label="Fragrance moods">
+          <button type="button" class="mood-tab is-active" data-mood-tab="calm">Calm &amp; Relaxed</button>
+          <button type="button" class="mood-tab" data-mood-tab="fresh">Fresh &amp; Energising</button>
+          <button type="button" class="mood-tab" data-mood-tab="warm">Warm &amp; Comforting</button>
+          <button type="button" class="mood-tab" data-mood-tab="earthy">Earthy &amp; Grounded</button>
+        </div>
+
+        <div id="finder-result" class="finder-result reveal"></div>
+      </div>
+    </section>
+
+    <!-- H. Editorial Lifestyle Section -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Living with LUMÉRE</span>
+          <h2 class="section-title">A Ritual of Your Own</h2>
+          <p class="lead">Quiet placements across the home—from sunlit bedside tables to travertine bath counters.</p>
+        </div>
+
+        <div class="ritual-grid">
+          <article class="ritual-card reveal">
+            <div class="ritual-card__media">
+              <img src="assets/images/ritual-bedside.jpg" alt="LUMÉRE diffuser on minimalist oak bedside table" loading="lazy">
+            </div>
+            <div class="ritual-card__space">The Bedroom</div>
+            <h3 class="ritual-card__title">Unhurried Mornings</h3>
+            <p class="ritual-card__desc">Place White Tea &amp; Fig beside linen bedding with five reeds for a soft, airy awakening.</p>
+          </article>
+
+          <article class="ritual-card reveal">
+            <div class="ritual-card__media">
+              <img src="assets/images/ritual-bath.jpg" alt="LUMÉRE diffuser on travertine spa bathroom counter" loading="lazy">
+            </div>
+            <div class="ritual-card__space">The Bath</div>
+            <h3 class="ritual-card__title">A Daily Sanctuary</h3>
+            <p class="ritual-card__desc">Neroli &amp; Bergamot elevates warm stone and steam into a restorative botanical ritual.</p>
+          </article>
+
+          <article class="ritual-card reveal">
+            <div class="ritual-card__media">
+              <img src="assets/images/philosophy-interior.jpg" alt="LUMÉRE diffuser on travertine coffee table in reading corner" loading="lazy">
+            </div>
+            <div class="ritual-card__space">Living &amp; Reading Corners</div>
+            <h3 class="ritual-card__title">Grounded Stillness</h3>
+            <p class="ritual-card__desc">Anchor open rooms with Santal &amp; Cedar or Amber &amp; Vanilla on low stone coffee tables.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. Newsletter Section -->
+    <section class="section section--beige">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <span class="eyebrow">The Journal</span>
+          <h2 class="section-title" style="margin:0.7rem 0 0.85rem;">Stay a Little Longer.</h2>
+          <p class="lead">Discover new fragrances, thoughtful rituals and moments of inspiration.</p>
+
+          <form id="newsletter-form" class="newsletter-form">
+            <input type="email" required placeholder="Enter your email address" aria-label="Email address">
+            <button type="submit">Subscribe</button>
+          </form>
+          <div id="newsletter-msg" class="newsletter-msg" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">LUMÉRE</a>
+          <p class="footer-tagline">Contemporary home fragrance crafted for slow living, mindful spaces, and understated luxury.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
+              </svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M10.5 16.5l1.5-6.5"></path>
+                <path d="M9.5 11.5c0-2 1.5-3.5 3.5-3.5 1.8 0 3 1.2 3 2.8 0 1.8-1.1 3.2-2.7 3.2-.8 0-1.4-.4-1.6-1"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Shop</h4>
+          <ul class="footer-col__list">
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="shop.html?collection=diffusers">Reed Diffusers</a></li>
+            <li><a href="refills.html">Refills</a></li>
+            <li><a href="shop.html?collection=signature">Signature Collection</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Atelier</h4>
+          <ul class="footer-col__list">
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="refills.html">Refill Philosophy</a></li>
+            <li><a href="story.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col__title">Client Care</h4>
+          <ul class="footer-col__list">
+            <li><a href="story.html#faqs">FAQs</a></li>
+            <li><a href="story.html#shipping">Shipping &amp; Returns</a></li>
+            <li><a href="story.html#contact">Concierge</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 LUMÉRE Home Fragrance. All rights reserved.</span>
+        <span>Crafted in India · Prices inclusive of all taxes (INR ₹)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Overlays -->
+  <div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+  <!-- Mobile Drawer -->
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="mobile-drawer__top">
+        <span class="nav-logo" style="font-size:1.35rem;">LUMÉRE</span>
+        <button type="button" data-close-overlay aria-label="Close menu" style="font-size:1.5rem;">×</button>
+      </div>
+      <nav class="mobile-drawer__links">
+        <a href="shop.html">Shop All</a>
+        <a href="shop.html?collection=diffusers">Reed Diffusers</a>
+        <a href="refills.html">The Refill System</a>
+        <a href="story.html">Our Story</a>
+      </nav>
+    </div>
+    <p style="font-size:0.82rem; color:var(--text-muted);">Complimentary shipping across India on orders over ₹4,500.</p>
+  </aside>
+
+  <!-- Shopping Bag Drawer -->
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping Bag">
+    <div class="cart-drawer__header">
+      <h2 class="cart-drawer__title">Shopping Bag</h2>
+      <button type="button" data-close-overlay aria-label="Close bag" style="font-size:1.5rem;">×</button>
+    </div>
+    <div id="cart-shipping-bar" class="cart-shipping-bar"></div>
+    <div id="cart-items-container" class="cart-drawer__body"></div>
+    <div class="cart-drawer__footer">
+      <div class="cart-subtotal">
+        <span class="eyebrow" style="color:var(--text-muted);">Subtotal</span>
+        <span id="cart-subtotal-value" class="serif" style="font-size:1.5rem;">₹0</span>
+      </div>
+      <button type="button" id="checkout-btn" class="btn btn--primary btn--full">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Search Overlay -->
+  <div id="search-overlay" class="search-overlay" aria-label="Search">
+    <div class="search-overlay__inner">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <span class="eyebrow">Search LUMÉRE</span>
+        <button type="button" data-close-overlay aria-label="Close search" style="font-size:1.6rem;">×</button>
+      </div>
+      <div class="search-input-wrap">
+        <input type="text" id="search-input" placeholder="Search by fragrance, note, or mood…">
+      </div>
+      <div id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Account Modal -->
+  <div id="account-modal" class="account-modal" aria-label="Account Sign In">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem;">
+      <h2 class="serif" style="font-size:1.8rem;">Atelier Account</h2>
+      <button type="button" data-close-overlay aria-label="Close account modal" style="font-size:1.5rem;">×</button>
+    </div>
+    <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:1.5rem;">Sign in to manage refill schedules and view past orders.</p>
+    <form id="account-form">
+      <div class="form-field">
+        <label for="acc-email">Email</label>
+        <input id="acc-email" type="email" required placeholder="you@example.com">
+      </div>
+      <div class="form-field">
+        <label for="acc-pass">Password</label>
+        <input id="acc-pass" type="password" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn btn--primary btn--full" style="margin-top:0.5rem;">Sign In</button>
+    </form>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
